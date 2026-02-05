@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 A Special Question 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts-container" id="hearts"></div>
+    
+    <div class="card">
+        <div class="video-frame">
+            <video id="moodVideo" autoplay loop muted playsinline>
+                <source id="videoSource" src="Happy.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="heart-icon">💝</div>
+        <h1>Do you want to be my Valentine, Vasudha?</h1>
+        <p class="subtitle">You make my heart skip a beat 💓</p>
+        
+        <div class="buttons">
+            <button class="btn yes-btn" onmouseover="playHappy()" onclick="sayYes()">Yes! 💖</button>
+            <button class="btn no-btn" id="noBtn" onmouseover="playSad(); moveButton()" onclick="moveButton()">No</button>
+        </div>
+    </div>
+
+    <div class="celebration hidden" id="celebration">
+        <div class="celebration-content">
+            <h1>Yay! 🎉💕</h1>
+            <div class="celebration-gif">
+                <img src="bm.gif" alt="Celebration">
+            </div>
+            <p class="thanks-msg">Thanks bemby! 💖</p>
+            <div class="big-heart">❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
