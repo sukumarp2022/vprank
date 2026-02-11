@@ -1,5 +1,6 @@
 # 💝 Valentine's Day Proposal
 
+A simple Valentine's Day Proposal.
 A beautiful, interactive Valentine's Day proposal page for Vasudha.
 
 ## Features
@@ -21,3 +22,5 @@ open index.html
 Or serve it with any static file server.
 
 ## Made with ❤️
+
+This is an automated update.
