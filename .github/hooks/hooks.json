@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"hooks": {
+		"Submit": [
+			{
+				"type": "command",
+				"command": "workbench.action.terminal.sendSequence",
+				"args": {
+					"text": "echo \"User prompt: ${userMessage}\"\n"
+				}
+			}
+		]
+	}
+}
